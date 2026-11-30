@@ -1,5 +1,38 @@
 [
   {
+    "id": "cup-20261212-spartak",
+    "team": "spartak",
+    "section": "mixed",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "competition": "cup",
+    "home": true,
+    "opponent": "Stopsley Sharks U16 Tiger Sharks",
+    "venue": "Linslade Galaxy U13 Spartak"
+  },
+  {
+    "id": "cup-20270130-lions",
+    "team": "lions",
+    "section": "girls",
+    "date": "2027-01-30",
+    "time": "10:30",
+    "competition": "cup",
+    "home": false,
+    "opponent": "Real Bedford Ladies & Girls U14 Pirates",
+    "venue": "Real Bedford Ladies & Girls U13 Pirates"
+  },
+  {
+    "id": "cup-20270130-panthers",
+    "team": "panthers",
+    "section": "girls",
+    "date": "2027-01-30",
+    "time": "10:30",
+    "competition": "cup",
+    "home": true,
+    "opponent": "Luton Town Ladies Youth U14 Wanderers",
+    "venue": "Linslade Galaxy U14 (Girls) Panthers"
+  },
+  {
     "id": "chiltern-20261018-lazio",
     "team": "lazio",
     "section": "mixed",
@@ -1265,10 +1298,10 @@
     "venue": ""
   },
   {
-    "id": "cup-20261128-spartak",
+    "id": "cup-20261205-spartak",
     "team": "spartak",
     "section": "mixed",
-    "date": "2026-11-28",
+    "date": "2026-12-05",
     "time": "09:00",
     "competition": "cup",
     "home": false,

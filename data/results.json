@@ -1,5 +1,44 @@
 [
   {
+    "id": "result-20261128-juve",
+    "date": "2026-11-28",
+    "team": "juve",
+    "section": "mixed",
+    "competition": "cup",
+    "home": true,
+    "opponent": "Towcester Town U12 Foxes",
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "outcome": "win",
+    "reportUrl": ""
+  },
+  {
+    "id": "result-20261128-porto",
+    "date": "2026-11-28",
+    "team": "porto",
+    "section": "mixed",
+    "competition": "cup",
+    "home": false,
+    "opponent": "Crawley Green Youth U14 (Sat) Raptors",
+    "goalsFor": 2,
+    "goalsAgainst": 6,
+    "outcome": "loss",
+    "reportUrl": ""
+  },
+  {
+    "id": "result-20261128-panthers",
+    "date": "2026-11-28",
+    "team": "panthers",
+    "section": "girls",
+    "competition": "cup",
+    "home": false,
+    "opponent": "Woburn & Wavendon U14 Lionesses Clarets",
+    "goalsFor": 1,
+    "goalsAgainst": 1,
+    "outcome": "win",
+    "reportUrl": ""
+  },
+  {
     "id": "result-20261121-lions",
     "date": "2026-11-21",
     "team": "lions",
