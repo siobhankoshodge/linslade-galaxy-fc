@@ -1,5 +1,170 @@
 [
   {
+    "id": "beds-girls-20261205-tigers-fa",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2026-12-05",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Biggleswade Town Youth U13",
+    "venue": "Biggleswade Town FC (9v9)"
+  },
+  {
+    "id": "beds-girls-20261212-tigers-fa",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Stotfold Junior U13 Lilacs",
+    "venue": "Arlesey Road Playing Field (9v9 #1)"
+  },
+  {
+    "id": "beds-girls-20261219-tigers-fa",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Sandy FC U13",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270109-tigers-fa",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-01-09",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Kempston Rovers G&L U13 Leopards",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20261205-lions-fa",
+    "team": "lions",
+    "section": "girls",
+    "date": "2026-12-05",
+    "time": "09:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Linslade Galaxy U14 Jaguars",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20261205-jaguars-fa",
+    "team": "jaguars",
+    "section": "girls",
+    "date": "2026-12-05",
+    "time": "09:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Linslade Galaxy U14 Lions",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20261212-panthers-fa",
+    "team": "panthers",
+    "section": "girls",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Luton Town Ladies Youth U14 Hatters",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J #2)"
+  },
+  {
+    "id": "beds-girls-20270109-panthers-fa",
+    "team": "panthers",
+    "section": "girls",
+    "date": "2027-01-09",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Shefford Saints U14 Reds",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J #2)"
+  },
+  {
+    "id": "mkddl-20261205-atletico-fa",
+    "team": "atletico",
+    "section": "mixed",
+    "date": "2026-12-05",
+    "time": "09:15",
+    "competition": "mkddl",
+    "home": true,
+    "opponent": "Great Horwood U11 Ravens",
+    "venue": ""
+  },
+  {
+    "id": "mkddl-20261212-dynamo-fa",
+    "team": "dynamo",
+    "section": "mixed",
+    "date": "2026-12-12",
+    "time": "09:30",
+    "competition": "mkddl",
+    "home": false,
+    "opponent": "Wingrave Juniors U7 Wingrave Wasps U7",
+    "venue": ""
+  },
+  {
+    "id": "chiltern-20261206-lazio-fa",
+    "team": "lazio",
+    "section": "mixed",
+    "date": "2026-12-06",
+    "time": "14:00",
+    "competition": "chiltern",
+    "home": true,
+    "opponent": "Bedford Park Rangers U16 Hurricanes",
+    "venue": "Cedars School, Leighton Buzzard"
+  },
+  {
+    "id": "chiltern-20261213-lazio-fa",
+    "team": "lazio",
+    "section": "mixed",
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "chiltern",
+    "home": true,
+    "opponent": "Crawley Green Youth U16 (Sun) Rockets",
+    "venue": "Cedars School, Leighton Buzzard"
+  },
+  {
+    "id": "beds-girls-20261205-meerkats-10",
+    "team": "meerkats",
+    "section": "girls",
+    "date": "2026-12-05",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Tattenhoe U9",
+    "venue": "Tattenhoe Pavilion (5v5)"
+  },
+  {
+    "id": "beds-girls-20261212-meerkats-11",
+    "team": "meerkats",
+    "section": "girls",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Real Bedford Ladies & Girls U9",
+    "venue": "VANDYKE UPPER SCHOOL (5v5)"
+  },
+  {
+    "id": "beds-girls-20261219-meerkats-12",
+    "team": "meerkats",
+    "section": "girls",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Arlesey Town Youth U9 Lionesses",
+    "venue": "Arlesey Town Youth U9 Lionesses"
+  },
+  {
     "id": "cup-20261212-spartak",
     "team": "spartak",
     "section": "mixed",
@@ -1489,7 +1654,7 @@
     "team": "borussia",
     "section": "mixed",
     "date": "2026-12-05",
-    "time": "09:00",
+    "time": "09:30",
     "competition": "mkddl",
     "home": false,
     "opponent": "Shenley FC U16 Harriers",
@@ -1555,7 +1720,7 @@
     "team": "lionesses",
     "section": "girls",
     "date": "2026-12-05",
-    "time": "10:30",
+    "time": "09:30",
     "competition": "beds-girls",
     "home": true,
     "opponent": "Stotfold Junior Lilacs",
@@ -1590,9 +1755,9 @@
     "date": "2026-12-12",
     "time": "09:00",
     "competition": "mkddl",
-    "home": false,
-    "opponent": "Olney FC U13 Harriers",
-    "venue": "OLNEY RECREATION GROUND"
+    "home": true,
+    "opponent": "Shenley FC U13 Raptors",
+    "venue": "CEDARS UPPER SCHOOL"
   },
   {
     "id": "mkddl-20261212-borussia-92",
@@ -1811,7 +1976,7 @@
     "time": "10:30",
     "competition": "beds-girls",
     "home": true,
-    "opponent": "Luton Town Ladies Youth Hatters",
+    "opponent": "FC Castlethorpe Youth U14",
     "venue": "VANDYKE UPPER SCHOOL (11v11 J #2)"
   },
   {
