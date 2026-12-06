@@ -1716,17 +1716,6 @@
     "venue": "CEDARS UPPER SCHOOL"
   },
   {
-    "id": "beds-girls-20261205-lionesses-9",
-    "team": "lionesses",
-    "section": "girls",
-    "date": "2026-12-05",
-    "time": "09:30",
-    "competition": "beds-girls",
-    "home": true,
-    "opponent": "Stotfold Junior Lilacs",
-    "venue": "VANDYKE UPPER SCHOOL (9v9)"
-  },
-  {
     "id": "beds-girls-20261205-panthers-10",
     "team": "panthers",
     "section": "girls",
@@ -1824,17 +1813,6 @@
     "home": true,
     "opponent": "Newport Pagnell Town Swans",
     "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
-  },
-  {
-    "id": "beds-girls-20261212-lionesses-10",
-    "team": "lionesses",
-    "section": "girls",
-    "date": "2026-12-12",
-    "time": "10:30",
-    "competition": "beds-girls",
-    "home": true,
-    "opponent": "Bromham United AFC Bluebirds",
-    "venue": "VANDYKE UPPER SCHOOL (9v9)"
   },
   {
     "id": "beds-girls-20261212-lions-8",
@@ -1958,17 +1936,6 @@
     "venue": "Hillgrounds Playing Fields (9v9)"
   },
   {
-    "id": "beds-girls-20261219-lions-9",
-    "team": "lions",
-    "section": "girls",
-    "date": "2026-12-19",
-    "time": "10:30",
-    "competition": "beds-girls",
-    "home": true,
-    "opponent": "City Colts Belles",
-    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
-  },
-  {
     "id": "beds-girls-20261219-panthers-10",
     "team": "panthers",
     "section": "girls",
@@ -2057,17 +2024,6 @@
     "venue": "CEDARS UPPER SCHOOL"
   },
   {
-    "id": "beds-girls-20270109-jaguars-10",
-    "team": "jaguars",
-    "section": "girls",
-    "date": "2027-01-09",
-    "time": "10:30",
-    "competition": "beds-girls",
-    "home": true,
-    "opponent": "Kempston Rovers Girls & Ladies Leopards",
-    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
-  },
-  {
     "id": "beds-girls-20270109-lions-10",
     "team": "lions",
     "section": "girls",
@@ -2132,17 +2088,6 @@
     "home": false,
     "opponent": "Newport Pagnell Town Swans",
     "venue": "Willen Sports Ground (11v11 J)"
-  },
-  {
-    "id": "beds-girls-20270116-bobcats-13",
-    "team": "bobcats",
-    "section": "girls",
-    "date": "2027-01-16",
-    "time": "10:30",
-    "competition": "beds-girls",
-    "home": false,
-    "opponent": "Dunstable FC Lionesses Wambach",
-    "venue": "Creasey Park (9v9 #1)"
   },
   {
     "id": "beds-girls-20270116-panthers-11",
@@ -2253,17 +2198,6 @@
     "home": true,
     "opponent": "Deanshanger Colts",
     "venue": "VANDYKE UPPER SCHOOL (9v9)"
-  },
-  {
-    "id": "beds-girls-20270123-lions-12",
-    "team": "lions",
-    "section": "girls",
-    "date": "2027-01-23",
-    "time": "10:30",
-    "competition": "beds-girls",
-    "home": true,
-    "opponent": "Kempston Rovers Girls & Ladies Leopards",
-    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
   },
   {
     "id": "friendly-20270123-panthers",
