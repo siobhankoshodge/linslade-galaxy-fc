@@ -1,5 +1,18 @@
 [
   {
+    "id": "result-20261206-lazio",
+    "date": "2026-12-06",
+    "team": "lazio",
+    "section": "mixed",
+    "competition": "chiltern",
+    "home": true,
+    "opponent": "Bedford Park Rangers U16 Hurricanes",
+    "goalsFor": 4,
+    "goalsAgainst": 3,
+    "outcome": "win",
+    "reportUrl": ""
+  },
+  {
     "id": "result-20261205-borussia",
     "date": "2026-12-05",
     "team": "borussia",
