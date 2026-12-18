@@ -1,5 +1,214 @@
 [
   {
+    "id": "beds-girls-20270123-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-01-23",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Ashwell Academicals",
+    "venue": "Smallgains Playing Field (9v9)"
+  },
+  {
+    "id": "beds-girls-20270130-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-01-30",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Pitstone & Ivinghoe Junior",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270206-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-02-06",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Linslade Galaxy Lionesses",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270213-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-02-13",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Deanshanger Colts & Girls",
+    "venue": "Deanshanger Sports Club (9v9)"
+  },
+  {
+    "id": "beds-girls-20270220-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-02-20",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Stotfold Junior Lilacs",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270227-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-02-27",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Pitstone & Ivinghoe Junior",
+    "venue": "Pitstone Sports Pavilion (9v9)"
+  },
+  {
+    "id": "beds-girls-20270306-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-03-06",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Bromham United AFC Bluebirds",
+    "venue": "Great Denham Pavilion (9v9 #1)"
+  },
+  {
+    "id": "beds-girls-20270313-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-03-13",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Deanshanger Colts & Girls",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270417-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-04-17",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Bromham United AFC Bluebirds",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270424-tigers-fa18",
+    "team": "tigers",
+    "section": "girls",
+    "date": "2027-04-24",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Ashwell Academicals",
+    "venue": "VANDYKE UPPER SCHOOL (9v9)"
+  },
+  {
+    "id": "beds-girls-20270116-bobcats-fa18",
+    "team": "bobcats",
+    "section": "girls",
+    "date": "2027-01-16",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Caddington Youth Kestrels",
+    "venue": "VANDYKE UPPER SCHOOL (9v9 #2)"
+  },
+  {
+    "id": "beds-girls-20270130-bobcats-fa18",
+    "team": "bobcats",
+    "section": "girls",
+    "date": "2027-01-30",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Sandy FC",
+    "venue": "Sunderland Road Recreation Ground (9v9)"
+  },
+  {
+    "id": "beds-girls-20270109-jaguars-fa18",
+    "team": "jaguars",
+    "section": "girls",
+    "date": "2027-01-09",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Berkhamsted Raiders Youth Red",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20270116-jaguars-fa18",
+    "team": "jaguars",
+    "section": "girls",
+    "date": "2027-01-16",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Woburn & Wavendon Lionesses Clarets",
+    "venue": "Wavendon Heights Hub (11v11 J)"
+  },
+  {
+    "id": "cup-20270206-jaguars-fa18",
+    "team": "jaguars",
+    "section": "girls",
+    "date": "2027-02-06",
+    "time": "10:30",
+    "competition": "cup",
+    "home": false,
+    "opponent": "Berkhamsted Raiders Youth Red",
+    "venue": "Durrants Lane Pitches (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20270220-jaguars-fa18",
+    "team": "jaguars",
+    "section": "girls",
+    "date": "2027-02-20",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Berkhamsted Raiders Youth Red",
+    "venue": "ASHLYNS SCHOOL (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20270123-lions-fa18",
+    "team": "lions",
+    "section": "girls",
+    "date": "2027-01-23",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": false,
+    "opponent": "Berkhamsted Raiders Youth Red",
+    "venue": "ASHLYNS SCHOOL (11v11 J)"
+  },
+  {
+    "id": "beds-girls-20270206-lions-fa18",
+    "team": "lions",
+    "section": "girls",
+    "date": "2027-02-06",
+    "time": "10:30",
+    "competition": "beds-girls",
+    "home": true,
+    "opponent": "Newport Pagnell Town Swans",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
+  },
+  {
+    "id": "cup-20270116-spartak-fa18",
+    "team": "spartak",
+    "section": "mixed",
+    "date": "2027-01-16",
+    "time": "10:30",
+    "competition": "cup",
+    "home": false,
+    "opponent": "Stotfold Junior U16 Ambers (BY)",
+    "venue": "Stotfold Junior U14 Ambers (BY)"
+  },
+  {
     "id": "chiltern-20270110-lazio",
     "team": "lazio",
     "section": "mixed",
@@ -1896,7 +2105,7 @@
     "team": "borussia",
     "section": "mixed",
     "date": "2026-12-19",
-    "time": "09:00",
+    "time": "09:30",
     "competition": "mkddl",
     "home": false,
     "opponent": "Aspley Guise U16 Pumas",
@@ -1920,9 +2129,9 @@
     "date": "2026-12-19",
     "time": "09:00",
     "competition": "mkddl",
-    "home": false,
-    "opponent": "Newton Longville U14 Lions",
-    "venue": "HAMMOND PARK"
+    "home": true,
+    "opponent": "Brickhill Wanderers U14",
+    "venue": "CEDARS UPPER SCHOOL"
   },
   {
     "id": "mkddl-20261219-spartak-98",
@@ -1962,7 +2171,7 @@
     "team": "jaguars",
     "section": "girls",
     "date": "2026-12-19",
-    "time": "10:30",
+    "time": "11:30",
     "competition": "beds-girls",
     "home": false,
     "opponent": "Cranfield Colts Ravens",
@@ -2008,9 +2217,9 @@
     "date": "2027-01-09",
     "time": "09:00",
     "competition": "mkddl",
-    "home": false,
+    "home": true,
     "opponent": "AFC Oakley U13 Predators",
-    "venue": "OAKLEY RECREATION ASSOCIATION SPORTS AND SOCIAL CLUB"
+    "venue": "CEDARS UPPER SCHOOL"
   },
   {
     "id": "mkddl-20270109-borussia-106",
@@ -2072,11 +2281,11 @@
     "team": "lions",
     "section": "girls",
     "date": "2027-01-09",
-    "time": "10:30",
+    "time": "11:00",
     "competition": "beds-girls",
     "home": false,
-    "opponent": "Real Bedford Ladies & Girls Vipers",
-    "venue": "Allen Park (11v11 J)"
+    "opponent": "Newport Pagnell Town Swans",
+    "venue": "Willen Sports Ground (11v11 J)"
   },
   {
     "id": "mkddl-20270116-bayern-109",
@@ -2127,11 +2336,11 @@
     "team": "lions",
     "section": "girls",
     "date": "2027-01-16",
-    "time": "09:30",
+    "time": "10:30",
     "competition": "beds-girls",
-    "home": false,
-    "opponent": "Newport Pagnell Town Swans",
-    "venue": "Willen Sports Ground (11v11 J)"
+    "home": true,
+    "opponent": "Real Bedford Ladies & Girls Vipers",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
   },
   {
     "id": "beds-girls-20270116-panthers-11",
@@ -2141,7 +2350,7 @@
     "time": "10:30",
     "competition": "beds-girls",
     "home": true,
-    "opponent": "Shefford Saints Reds",
+    "opponent": "Sandy FC",
     "venue": "VANDYKE UPPER SCHOOL (11v11 J #2)"
   },
   {
@@ -2162,9 +2371,9 @@
     "date": "2027-01-23",
     "time": "09:00",
     "competition": "mkddl",
-    "home": false,
+    "home": true,
     "opponent": "Buckingham FC Youth U13 Wanderers",
-    "venue": "UNIVERSITY OF BUCKINGHAM SPORTS FIELD"
+    "venue": "CEDARS UPPER SCHOOL"
   },
   {
     "id": "mkddl-20270123-juve-111",
@@ -2228,9 +2437,9 @@
     "date": "2027-01-23",
     "time": "10:30",
     "competition": "beds-girls",
-    "home": false,
-    "opponent": "Cranfield Colts Ravens",
-    "venue": "CRANFIELD PAVILION (11v11) 3G"
+    "home": true,
+    "opponent": "City Colts Belles",
+    "venue": "VANDYKE UPPER SCHOOL (11v11 J)"
   },
   {
     "id": "beds-girls-20270123-lionesses-12",
@@ -2371,9 +2580,9 @@
     "date": "2027-01-30",
     "time": "10:30",
     "competition": "beds-girls",
-    "home": true,
-    "opponent": "FC Castlethorpe Youth",
-    "venue": "VANDYKE UPPER SCHOOL (11v11 J #2)"
+    "home": false,
+    "opponent": "Bedford Town Belles",
+    "venue": "KINGSFIELD SPORTS GROUND (11v11 J)"
   },
   {
     "id": "mkddl-20270206-bayern-126",
@@ -2416,8 +2625,8 @@
     "time": "09:00",
     "competition": "mkddl",
     "home": false,
-    "opponent": "Real Bedford Wixams U14 Athletic",
-    "venue": "WANDERERS PARK"
+    "opponent": "Stoke Hammond Youth U14 Warriors",
+    "venue": "LIFT SIR HERBERT LEON LEISURE CENTRE"
   },
   {
     "id": "mkddl-20270206-spartak-129",
@@ -2427,8 +2636,8 @@
     "time": "09:00",
     "competition": "mkddl",
     "home": false,
-    "opponent": "Willen U16 Rockets",
-    "venue": "WILLEN PAVILION"
+    "opponent": "GLK United U16 Gold",
+    "venue": "ASHTON COMMUNITY SPORTS CLUB"
   },
   {
     "id": "mkddl-20270206-wanderers-124",
@@ -2437,9 +2646,9 @@
     "date": "2027-02-06",
     "time": "09:00",
     "competition": "mkddl",
-    "home": false,
+    "home": true,
     "opponent": "Brickhill Wanderers U12 Magpies",
-    "venue": "Brickhill Wanderers U11 Magpies"
+    "venue": "CEDARS UPPER SCHOOL"
   },
   {
     "id": "mkddl-20270206-barca-127",
